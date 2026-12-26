@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>YTM 小幫手 隱私權政策 / YTM Helper Privacy Policy</title>
+<style>
+  :root { color-scheme: light dark; --ink: #1d1b22; --muted: #5d5868; --line: #e3dfe8; --bg: #fbfaf7; --accent: #c2185b; }
+  @media (prefers-color-scheme: dark) { :root { --ink: #ece9f1; --muted: #a9a3b4; --line: #34303b; --bg: #17151b; --accent: #f06292; } }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.75 "Noto Sans TC", "Microsoft JhengHei", system-ui, sans-serif; }
+  main { max-width: 44rem; margin: 0 auto; padding: 3rem 1.25rem 4rem; }
+  h1 { font-size: 1.75rem; line-height: 1.3; margin: 0 0 .25rem; }
+  h2 { font-size: 1.15rem; margin: 2.25rem 0 .5rem; }
+  p, li { margin: .5rem 0; }
+  ul { padding-left: 1.25rem; }
+  table { width: 100%; border-collapse: collapse; margin: .75rem 0; font-size: .95rem; }
+  th, td { text-align: left; vertical-align: top; padding: .5rem .5rem .5rem 0; border-bottom: 1px solid var(--line); }
+  th { font-weight: 600; }
+  .meta { color: var(--muted); font-size: .9rem; margin: 0 0 2rem; }
+  .lang { margin: 0 0 2rem; }
+  .lang a { color: var(--accent); }
+  hr { border: 0; border-top: 1px solid var(--line); margin: 3.5rem 0; }
+  code { font-size: .9em; }
+  /* 手機：表格一項一項往下排，不要擠成三欄 */
+  @media (max-width: 40rem) {
+    thead { display: none; }
+    table, tbody, tr, td { display: block; }
+    tr { padding: .75rem 0; border-bottom: 1px solid var(--line); }
+    td { padding: .15rem 0; border: 0; overflow-wrap: anywhere; }
+    td:first-child { font-weight: 600; }
+    td:nth-child(n+2)::before { color: var(--muted); }
+    #zh td:nth-child(2)::before { content: "送出："; }
+    #zh td:nth-child(3)::before { content: "送到："; }
+    #en td:nth-child(2)::before { content: "Sent: "; }
+    #en td:nth-child(3)::before { content: "To: "; }
+  }
+</style>
+</head>
+<body>
+<main>
+<section id="zh" lang="zh-Hant">
+  <h1>YTM 小幫手 隱私權政策</h1>
+  <p class="meta">最後更新：2026 年 12 月 26 日　適用版本：1.0.0 起</p>
+  <p class="lang"><a href="#en">English version below</a></p>
+
+  <p>YTM 小幫手是給 YouTube Music 用的瀏覽器擴充功能，由個人開發，與 Google、YouTube 無關。這份政策說明它處理哪些資料、存在哪裡、會送到哪裡。</p>
+
+  <h2>一句話版本</h2>
+  <p>你的資料只存在你自己的瀏覽器裡。除非你自己送出回報，或自己打開「自動錯誤回報」，開發者收不到任何使用者資料。只有為了查歌詞、曲風、歌曲介紹或翻譯，才會把歌名、歌手名稱或歌詞文字送到下面列出的公開服務。</p>
+
+  <h2>存在你瀏覽器裡的資料</h2>
+  <ul>
+    <li>封鎖名單、白名單、設定，以及每天自動留的還原點（最多 7 份）</li>
+    <li>收聽紀錄（聽了哪些歌、多久、跳過哪些），只用來在你的電腦上做統計</li>
+    <li>歌詞、翻譯和查詢結果的快取</li>
+    <li>你上傳的背景圖片（包括子母畫面的）、歌詞本、單字本、標籤、心情日曆</li>
+    <li>錯誤紀錄：存在本機，敏感內容會先遮掉；只有你自己在「回報問題」按下按鈕時才會產生報告；「自動錯誤回報」預設關閉，你自己打開後才會傳送錯誤訊息（見下表）</li>
+  </ul>
+
+  <h2>會送出去的資料</h2>
+  <p>只有下面這些功能會連到外部服務。歌曲背景只有你打開時才會查，其他的都可以在設定裡關掉。請求都不附帶你的帳號或登入資訊。</p>
+  <table>
+    <thead><tr><th>功能</th><th>送出的內容</th><th>送到哪裡</th></tr></thead>
+    <tbody>
+      <tr><td>同步歌詞</td><td>歌名、歌手、專輯名稱、歌曲長度；或影片 ID</td><td>LRCLIB（lrclib.net）、YouTube Music</td></tr>
+      <tr><td>歌曲背景</td><td>歌名、歌手名稱</td><td>MusicBrainz（musicbrainz.org）、維基百科（wikipedia.org）</td></tr>
+      <tr><td>曲風分類、AI 歌手判斷</td><td>歌手名稱；YouTube Music 公開歌手頁的 ID</td><td>iTunes Search API（itunes.apple.com）、Wikidata（query.wikidata.org）、MusicBrainz、YouTube Music</td></tr>
+      <tr><td>歌詞翻譯</td><td>歌詞或歌曲介紹的文字</td><td>Google 翻譯（translate.googleapis.com）；選「瀏覽器內建」則不送出</td></tr>
+      <tr><td>人工翻譯（選用，要你勾選並允許）</td><td>歌名、歌手名；都找不到時，再送一句歌詞到網易雲音樂</td><td>網易雲音樂（music.163.com）、QQ 音樂（y.qq.com），用來找別人翻好的歌詞翻譯；歌名另外送到 VocaDB（vocadb.net），歌曲編號送到 GitHub 上的 AMLL 歌詞庫（raw.githubusercontent.com）</td></tr>
+      <tr><td>專輯封面、頭像</td><td>讀取圖片（不送出任何資料）</td><td>YouTube 的圖片伺服器（googleusercontent.com、ggpht.com、ytimg.com）</td></tr>
+      <tr><td>回報問題（只在你按「送出回報」並按「確定送出」時；送不出去時改成打開表單，由你按「提交」）</td><td>你寫的問題描述，和你勾選的報告內容：版本與瀏覽器資訊、設定（不含名單）、最近的錯誤紀錄、效能數字。不含收聽紀錄、封鎖名單、歌名和帳號</td><td>開發者的 Google 表單（docs.google.com），只有開發者看得到。直接送出要你允許一次，只限那一張表單，送出時不帶你的 Google 登入</td></tr>
+      <tr><td>自動錯誤回報（預設關閉，要你在「隱私權與安全性」打開並允許）</td><td>錯誤發生的時間、位置和錯誤訊息（引號裡的文字、網址、信箱、金鑰先遮掉）、小幫手版本、瀏覽器種類與主版本、介面語言。不含歌名、歌手、設定、名單、收聽紀錄和帳號。新的錯誤先在本機收集 6 小時再一起送，一天最多 1 次；送出前可以在同一頁看到完整內容</td><td>開發者的 Google 表單（docs.google.com），只限那一張表單，送出時不帶你的 Google 登入</td></tr>
+      <tr><td>推薦歌單「從第一首開始播」</td><td>推薦歌單的歌曲 ID</td><td>YouTube Music：用它自己的「新增至待播清單」把歌放進那個分頁的待播清單，不會存進你的帳號</td></tr>
+      <tr><td>跨裝置同步（預設關閉）</td><td>設定、封鎖名單、白名單</td><td>你登入的瀏覽器帳號內建的同步功能，只同步到你自己的裝置</td></tr>
+    </tbody>
+  </table>
+  <p>送出前你可以在表單上看到完整內容，可以修改或刪掉；也可以不用表單，改成複製或下載報告自己寄。</p>
+  <p>這些服務各自有自己的隱私權政策，例如 Google、網易雲音樂、QQ 音樂、GitHub、VocaDB、Apple、Wikidata、MusicBrainz、維基百科、LRCLIB。</p>
+  <p>「聽聲音判斷 AI」（預設關閉）打開後，會在你播歌時旁聽 10 到 30 秒，用內建的模型在你的電腦上判斷；聲音只暫時放在記憶體，算完就丟掉，不會存檔或上傳，只在本機留下每首歌的判斷結果。「查查看」只在你點擊時開啟一個搜尋分頁。</p>
+
+  <h2>怎麼保護你的資料</h2>
+  <ul>
+    <li>所有連線都加密，只能連到上面列出的服務，也不會帶著你的登入資料</li>
+    <li>備份檔可以設密碼，用 AES-256 加密；密碼不會存下來，忘了就打不開</li>
+    <li>存在瀏覽器裡的資料沒有另外加密，能使用你電腦帳號的人就看得到</li>
+  </ul>
+
+  <h2>不會做的事</h2>
+  <ul>
+    <li>不收集姓名、email、帳號、位置等個人資料</li>
+    <li>不讀取 YouTube Music 以外的網站</li>
+    <li>不出售、不分享資料給廣告商或任何第三方</li>
+    <li>不使用分析或追蹤工具</li>
+  </ul>
+  <p>取得的資料只用在上面列出的功能，並遵守 Chrome 線上應用程式商店的使用者資料政策（包含「有限使用」規定）和 Microsoft Edge 附加元件的開發人員政策。</p>
+
+  <h2>刪除資料</h2>
+  <p>你可以隨時在儀表板「隱私權與安全性」匯出全部資料、刪除收聽紀錄、清除歌詞與翻譯快取。移除擴充功能時，瀏覽器會一併刪除它存在這台電腦的資料。</p>
+
+  <h2>政策變更</h2>
+  <p>如果之後新增會連網的功能或改變資料處理方式，會先更新這份政策，並寫在儀表板的「更新紀錄」裡。</p>
+
+  <h2>聯絡</h2>
+  <p>有任何問題請寄信到：<a href="mailto:yoru0940705@gmail.com">yoru0940705@gmail.com</a></p>
+</section>
+
+<hr>
+
+<section id="en" lang="en">
+  <h1>YTM Helper Privacy Policy</h1>
+  <p class="meta">Last updated: December 26, 2026 · Applies to version 1.0.0 and later</p>
+
+  <p>YTM Helper is a browser extension for YouTube Music made by an independent developer. It is not affiliated with Google or YouTube. This policy explains what data it handles, where it is stored and where it is sent.</p>
+
+  <h2>In short</h2>
+  <p>Your data stays in your own browser. The developer receives no user data unless you send a report yourself or turn on "Automatic error reports" yourself. Song titles, artist names or lyric text are sent only to the public services listed below, to look up lyrics, genres, song information or translations.</p>
+
+  <h2>Data stored in your browser</h2>
+  <ul>
+    <li>Block list, allowlist and settings, plus restore points saved automatically every day (up to 7)</li>
+    <li>Listening history (which songs, for how long, which were skipped), used only for statistics on your computer</li>
+    <li>Caches of lyrics, translations and lookups</li>
+    <li>Background pictures you upload (including the one for picture-in-picture), saved lyric lines, word book, tags and mood calendar</li>
+    <li>Error logs: kept locally with sensitive parts masked; a report is created only when you press a button under "Report a problem"; "Automatic error reports" is off by default and sends error messages only after you turn it on (see the table)</li>
+  </ul>
+
+  <h2>Data that is sent</h2>
+  <p>Only these features go online. Song info is looked up only when you open it, and all the others can be turned off in the settings. Requests never include your account or sign-in information.</p>
+  <table>
+    <thead><tr><th>Feature</th><th>What is sent</th><th>Where</th></tr></thead>
+    <tbody>
+      <tr><td>Synced lyrics</td><td>Song title, artist, album and duration; or the video ID</td><td>LRCLIB (lrclib.net), YouTube Music</td></tr>
+      <tr><td>Song info</td><td>Song title and artist name</td><td>MusicBrainz (musicbrainz.org), Wikipedia (wikipedia.org)</td></tr>
+      <tr><td>Genres, AI artist detection</td><td>Artist name; the ID of the public YouTube Music artist page</td><td>iTunes Search API (itunes.apple.com), Wikidata (query.wikidata.org), MusicBrainz, YouTube Music</td></tr>
+      <tr><td>Lyric translation</td><td>Lyric or song-info text</td><td>Google Translate (translate.googleapis.com); nothing is sent with the browser's built-in translator</td></tr>
+      <tr><td>Human translations (optional, only if you turn it on and allow it)</td><td>Song title and artist name; if nothing is found, one line of the lyrics to NetEase Cloud Music</td><td>NetEase Cloud Music (music.163.com) and QQ Music (y.qq.com), to find a translation someone already wrote; the title is also sent to VocaDB (vocadb.net) and the song number to the AMLL lyrics library on GitHub (raw.githubusercontent.com)</td></tr>
+      <tr><td>Album covers, avatars</td><td>Images are downloaded; no data is sent</td><td>YouTube image servers (googleusercontent.com, ggpht.com, ytimg.com)</td></tr>
+      <tr><td>Report a problem (only when you press "Send report" and then "Send it"; if that fails, the form opens and you press "Submit")</td><td>Your description of the problem and the parts of the report you keep ticked: version and browser, settings (without your lists), recent error log, performance numbers. No listening history, block list, song titles or account</td><td>The developer's Google Form (docs.google.com), seen only by the developer. Sending directly needs your permission once, only for that one form, and does not use your Google sign-in.</td></tr>
+      <tr><td>Automatic error reports (off by default; only if you turn it on under "Privacy &amp; security" and allow it)</td><td>When and where the error happened and the error message (quoted text, URLs, e-mail addresses and keys masked first), the extension version, browser type and major version, interface language. No song titles, artists, settings, lists, listening history or account data. New errors are collected locally for 6 hours and sent together, at most once a day; the exact text can be viewed on the same page beforehand</td><td>The developer's Google Form (docs.google.com), limited to that one form, sent without your Google sign-in</td></tr>
+      <tr><td>Mix “Play from the first song”</td><td>The song IDs of the mix</td><td>YouTube Music: its own “Add to queue” puts the songs into that tab's Up next queue; nothing is saved to your account</td></tr>
+      <tr><td>Sync across devices (off by default)</td><td>Settings, block list, allowlist</td><td>Your browser account's built-in sync, to your own devices only</td></tr>
+    </tbody>
+  </table>
+  <p>Before sending you can see the whole report on the form and edit or delete any of it, or skip the form and copy or download the report instead.</p>
+  <p>Each of these services has its own privacy policy (Google, NetEase Cloud Music, QQ Music, GitHub, VocaDB, Apple, Wikidata, MusicBrainz, Wikipedia, LRCLIB).</p>
+  <p>Listen for AI music (off by default), once turned on, listens to 10 to 30 seconds of the song you are playing and checks it with a bundled model on your computer; the sound stays in memory only while it is being checked, is never saved or uploaded, and only the result for each song is kept on your computer. "Look it up" only opens a search tab when you click it.</p>
+
+  <h2>How your data is protected</h2>
+  <ul>
+    <li>Every connection is encrypted, can only go to the services listed above, and never carries your sign-in</li>
+    <li>Backup files can be protected with a password (AES-256). The password is never stored, so a forgotten one cannot be recovered</li>
+    <li>Data stored in the browser is not encrypted separately, so anyone who can use your computer account can see it</li>
+  </ul>
+
+  <h2>What it never does</h2>
+  <ul>
+    <li>Collect personal data such as your name, email, account or location</li>
+    <li>Read websites other than YouTube Music</li>
+    <li>Sell or share data with advertisers or any third party</li>
+    <li>Use analytics or tracking tools</li>
+  </ul>
+  <p>The data is used only for the features listed above. This use complies with the Chrome Web Store User Data Policy, including the Limited Use requirements, and with the Microsoft Edge Add-ons developer policies.</p>
+
+  <h2>Deleting your data</h2>
+  <p>At any time, under Privacy &amp; security in the dashboard, you can export all data, delete your listening history and clear the lyrics and translation caches. Removing the extension also removes the data it stored on this computer.</p>
+
+  <h2>Changes</h2>
+  <p>If a future version adds an online feature or changes how data is handled, this policy will be updated first, and the change will be listed under "Changelog" in the dashboard.</p>
+
+  <h2>Contact</h2>
+  <p>Questions: <a href="mailto:yoru0940705@gmail.com">yoru0940705@gmail.com</a></p>
+</section>
+</main>
+</body>
+</html>
